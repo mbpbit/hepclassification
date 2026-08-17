@@ -1,0 +1,29 @@
+{
+    "target": "Category",
+    "random_state": 42,
+    "test_size": 0.2,
+    "numeric_features": [
+        "Unnamed: 0",
+        "Age",
+        "ALB",
+        "ALP",
+        "ALT",
+        "AST",
+        "BIL",
+        "CHE",
+        "CHOL",
+        "CREA",
+        "GGT",
+        "PROT"
+    ],
+    "categorical_features": [
+        "Sex"
+    ],
+    "classes": [
+        "0=Blood Donor",
+        "0s=suspect Blood Donor",
+        "1=Hepatitis",
+        "2=Fibrosis",
+        "3=Cirrhosis"
+    ]
+}
